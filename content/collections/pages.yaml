@@ -1,0 +1,4 @@
+title: Pages
+route: '{slug}'
+template: pages/index
+mount: home
