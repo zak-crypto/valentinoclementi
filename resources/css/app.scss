@@ -1,0 +1,54 @@
+// Entry point — real design tokens and components arrive in M3.
+
+:root {
+    --bg-base: #0a0a0a;
+    --fg-primary: #f5f5f0;
+    --accent-gold: #c9a961;
+    --font-serif: 'Fraunces', Georgia, serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg-base);
+    color: var(--fg-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+
+    &:focus {
+        left: 1rem;
+        top: 1rem;
+        background: var(--accent-gold);
+        color: var(--bg-base);
+        padding: 0.5rem 1rem;
+        z-index: 9999;
+    }
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.hero {
+    padding: 6rem 0;
+}
+
+.hero__heading {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 400;
+    margin: 0;
+}
