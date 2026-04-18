@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="{{ site:short_locale }}">
+<head>
+    {{ partial:head }}
+    {{ vite src="resources/css/app.scss|resources/js/app.js" }}
+</head>
+<body class="theme-dark-editorial">
+    <a class="skip-link" href="#main">Salta al contenuto</a>
+    {{ partial:header }}
+    <main id="main">
+        {{ template_content }}
+    </main>
+    {{ partial:footer }}
+</body>
+</html>
